@@ -1,16 +1,14 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; }
+body { display: flex; flex-direction: column; background: #3b2a78; color: #fff;
+  font-family: ui-rounded, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
+#escena { flex: 1; min-height: 0; }
+canvas { display: block; touch-action: none; }
+#panel { background: #241752; padding: 10px 10px calc(10px + env(safe-area-inset-bottom)); }
+.fila { display: flex; gap: 6px; margin-bottom: 6px; overflow-x: auto; }
+button { flex: 1 0 auto; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px;
+  font: 700 15px ui-rounded, system-ui, sans-serif; background: #5a45b0; color: #fff;
+  touch-action: manipulation; }
+button.activo, #nuevo { background: #ffc928; color: #241752; }
+#estado { font-size: 13px; text-align: center; min-height: 18px; }
 
-body {
-  overflow: hidden;
-  background-color: #111;
-}
-
-canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
